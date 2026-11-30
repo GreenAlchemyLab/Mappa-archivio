@@ -1,5 +1,4 @@
-# 🗺️ Mappa Giri
-
+# 🗺️ Mappa di lavoro
 **La mappa di lavoro per chi passa le giornate in movimento.**
 
 Un'app web leggera per tecnici, agenti e venditori che visitano molti luoghi: organizza i punti da raggiungere su una mappa, filtra in un attimo quello che serve, tiene le note di ogni visita e calcola il giro più breve tra le tappe.
